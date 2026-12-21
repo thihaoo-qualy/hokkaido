@@ -502,7 +502,7 @@ body {
 
 .p-sp-nav {
   display: none;
-  position: relative;
+  /* position: relative; */
 }
 
 .p-sp-nav_inner {
@@ -852,7 +852,7 @@ body {
 
   .p-sp-nav {
     display: block;
-    min-height: 70px;
+    /* min-height: 70px; */
   }
 
   .p-sp-nav_inner {
