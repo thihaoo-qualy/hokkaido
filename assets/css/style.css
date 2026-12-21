@@ -260,7 +260,7 @@ body {
 
   max-width: 1800px;
   width: 100%;
-  padding: 20px 30px;
+  padding: 10px 30px;
   background-color: #ffffff;
   margin: 0 auto;
   border-radius: 15px;
@@ -405,16 +405,25 @@ body {
   background-color: #ffffff;
   margin: 0 auto;
 
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 774px) minmax(0, 1fr);
+  display: flex;
+  /* justify-content: space-between; */
   align-items: center;
-  text-align: center;
+  text-align: left;
 
   box-sizing: border-box;
 
-  padding: 90px 80px;
+  box-shadow: 5px 3px 40px #bebebe;
 
-  border-radius: 15px;
+  padding: 90px 80px 90px 78px;
+
+  border-radius: 40px;
+
+  margin-bottom: 30px;
+  /* gap:0px; */
+}
+
+.p-news_head {
+  margin-right: 74px;
 }
 
 .p-news_head p:first-child {
@@ -428,18 +437,19 @@ body {
 }
 
 .p-news_list {
-  width: 100%;
   max-width: 774px;
+  width: 100%;
   display: flex;
   flex-direction: column;
-  gap: 33px;
+  gap: 29px;
 
+  margin-right: 137px;
   position: relative;
 }
 
 .p-news_item {
-  display: grid;
-  grid-template-columns: auto auto auto;
+  display: flex;
+  justify-content: space-between;
   align-items: center;
   gap: 40px;
 }
@@ -465,7 +475,7 @@ body {
   content: "";
   position: absolute;
   top: 50%;
-  right: -40px;
+  right: -95px;
   height: 140px;
   border-right: 1.5px dashed #bebebe;
   transform: translateY(-50%);
@@ -473,17 +483,17 @@ body {
 
 .p-news_btn {
   position: relative;
-  box-sizing: border-box;
-  padding-right: 4.2rem;
+  /* box-sizing: border-box; */
+  /* padding-right: 4.2rem; */
 }
 
 .p-news_btn::after {
   content: "";
   position: absolute;
   top: 50%;
-  right: 0px;
-  width: 3.2rem;
-  height: 3.2rem;
+  right: -60px;
+  width: 40px;
+  height: 40px;
   background: #03561e url("../images/right-arrow.png") center / 10px 14px
     no-repeat;
   border-radius: 50%;
@@ -626,16 +636,17 @@ body {
 }
 
 @media screen and (max-width: 1465px) {
-  .p-news {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 450px) minmax(0, 1fr);
-  }
-
   .p-news_item {
     gap: 5px;
   }
 
+  .p-news_list {
+    margin-right: 110px;
+    gap: 20px;
+  }
+
   .p-news_list::after {
-    right: -20px;
+    right: -65px;
   }
 
   .p-nav {
@@ -675,6 +686,33 @@ body {
   }
 }
 
+@media screen and (max-width: 1372px) {
+  .p-news_head {
+    margin-right: 44px;
+  }
+  .p-news_list::after {
+    right: -45px;
+  }
+
+  .p-news_list {
+    margin-right: 70px;
+    gap: 10px;
+  }
+}
+
+@media screen and (max-width: 1322px) {
+  .p-news_head {
+    margin-right: 24px;
+  }
+  .p-news_list::after {
+    right: -25px;
+  }
+
+  .p-news_list {
+    margin-right: 40px;
+  }
+}
+
 @media screen and (max-width: 1300px) {
   .c-down-arrow::after {
     right: 0px;
@@ -705,6 +743,52 @@ body {
   }
 }
 
+@media screen and (max-width: 1242px) {
+  .p-news {
+    justify-content: center;
+  }
+  .p-news_head {
+    margin-right: 14px;
+  }
+
+  .p-news_list {
+    margin-right: 25px;
+  }
+
+  .p-news_list::after {
+    right: -20px;
+  }
+
+  .p-news_btn::after {
+    right: -50px;
+  }
+
+  .p-news {
+    padding: 60px 20px;
+  }
+}
+
+@media screen and (max-width: 1260px) {
+  .p-news {
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .p-news_list::after {
+    text-align: center;
+    width: 100%;
+    top: 40%;
+    left: auto;
+    right: auto;
+    border-right: none;
+    border-bottom: 1.5px dashed #bebebe;
+  }
+
+  .p-news_list {
+    margin-right: 0px;
+  }
+}
+
 @media screen and (max-width: 1204px) {
   .p-logo h1 {
     font-size: 20px;
@@ -717,20 +801,14 @@ body {
   }
 }
 
-/* @media screen and (max-width: 1155px) {
-  .p-logo h1 {
-    font-size: 17px;
-  }
-} */
-
 @media screen and (max-width: 1100px) {
   .p-nav {
     padding: 40px 30px 0px 30px;
   }
 
-  .p-news {
+  /* .p-news {
     grid-template-columns: minmax(0, 1fr) minmax(0, 400px) minmax(0, 1fr);
-  }
+  } */
 
   .p-news_list::after {
     right: -5px;
@@ -753,21 +831,6 @@ body {
 }
 
 @media screen and (max-width: 950px) {
-  .p-news {
-    grid-template-columns: 1fr;
-    gap: 30px;
-  }
-
-  .p-news_list::after {
-    text-align: center;
-    width: 100%;
-    top: 70%;
-    left: auto;
-    right: auto;
-    border-right: none;
-    border-bottom: 1.5px dashed #bebebe;
-  }
-
   .p-news_btn {
     margin-top: 15px;
   }
@@ -816,49 +879,28 @@ body {
   }
 }
 
+@media screen and (max-width: 782px) {
+  .p-news_list::after {
+    top: 58%;
+  }
+  .p-news_item span {
+    padding: 5px 12px;
+  }
+}
+
 @media screen and (max-width: 768px) {
-  /* .nav-bar {
-    display: none;
-  }
-
-  .p-sp-nav {
-    display: block;
-    min-height: 70px;
-  }
-
-  .p-sp-nav_inner {
-    background-color: #eff8e3;
-  } */
-
   .home-section {
     background: linear-gradient(to bottom, #eff8e3 80%, transparent 80%);
   }
 
-  .p-news {
-    grid-template-columns: minmax(0, 345px);
-    justify-content: center;
-    gap: 35px;
-    padding: 64px 32px;
-
-    margin: 0 auto;
-  }
-
-  .p-news_list {
-    justify-self: center;
-  }
-
   .p-news_item {
-    grid-template-columns: max-content minmax(0, 1fr);
+    flex-wrap: wrap;
+    justify-content: flex-start;
     column-gap: 30px;
-    row-gap: 20px;
-  }
-
-  .p-news_item span {
-    width: fit-content;
   }
 
   .p-news_item span + p {
-    grid-column: 1 / -1;
+    flex-basis: 100%;
   }
 
   .p-news_list::after {
@@ -873,6 +915,10 @@ body {
 
   .p-news_btn {
     margin-top: 40px;
+  }
+
+  .p-news_list::after {
+    top: 83%;
   }
 }
 
@@ -892,11 +938,7 @@ body {
 
   .p-mv_left {
     background-image: url("../images/sp-left-bg.png");
-    /* max-width: 460px;
-        width: 100%; */
-    /* background-size: 100% 300px;  */
     background-position: left center;
-    /* background-position: center; */
     margin-top: 20px;
   }
 
@@ -911,10 +953,6 @@ body {
   .p-mv_sp {
     margin-top: 30px;
   }
-}
-
-@media screen and (max-width: 1073) {
- 
 }
 
 @media screen and (max-width: 500px) {
@@ -939,7 +977,7 @@ body {
 
 .about-us-section {
   background-color: #ffffff;
-  padding: 60px 0;
+  padding: 120px 0;
 }
 
 .about-us_inner {
@@ -1244,11 +1282,11 @@ h2 {
 
 .p-faq_btn {
   flex: 1;
-  max-height: 80px;
+  /* max-height: 80px; */
   background-color: #eee;
   color: #444;
   cursor: pointer;
-  padding: 30px 30px;
+  padding: 24px 30px;
   border: none;
   text-align: left;
   font-size: 15px;
