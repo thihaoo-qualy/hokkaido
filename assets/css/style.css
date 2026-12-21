@@ -913,6 +913,10 @@ body {
     border-bottom: 1.5px dashed #bebebe;
   }
 
+  .p-news_head {
+    text-align: center;
+  }
+
   .p-news_btn {
     margin-top: 40px;
     align-self: flex-end;
