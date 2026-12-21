@@ -389,13 +389,16 @@ body {
   transform: translateY(-50%);
 }
 
-.p-mv_right {
-  background-image: url("../images/right-background-people.png");
-  width: 693px;
-  min-height: 480px;
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: contain;
+.p-mv_visual {
+  display: block;
+  width: 100%;
+  max-width: 693px;
+}
+
+.p-mv_visual img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .p-news {
@@ -891,6 +894,10 @@ body {
 @media screen and (max-width: 768px) {
   .home-section {
     background: linear-gradient(to bottom, #eff8e3 80%, transparent 80%);
+  }
+
+  .p-mv_visual {
+    margin-top: 30px;
   }
 
   .p-news_item {
