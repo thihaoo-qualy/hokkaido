@@ -1,3 +1,10 @@
+<!-- font family -->
+ font-family: "Noto Sans JP", sans-serif;
+ font-family: "Lato", sans-serif;
+
+
+
+
 # Project Frame — pf-rem-slick
 
 jQuery 4၊ Slick slider၊ responsive header၊ hamburger menu၊ footer နဲ့ accordion ပါဝင်တဲ့ static HTML starter ဖြစ်ပါတယ်။

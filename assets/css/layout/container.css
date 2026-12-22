@@ -1,13 +1,14 @@
 /* Reusable content width. */
-.l-container {
-    width: calc(100% - 4rem);
-    max-width: 112rem;
-    margin-right: auto;
-    margin-left: auto;
+
+.l-common-container {
+  max-width: 1800px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
 }
 
 @media screen and (max-width: 768px) {
-    .l-container {
-        width: calc(100% - 3.2rem);
-    }
+  .l-common-container {
+    padding: 0 15px;
+  }
 }

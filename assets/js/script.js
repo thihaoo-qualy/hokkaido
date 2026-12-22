@@ -6,35 +6,12 @@ acc.forEach((item) => {
 
     button.addEventListener("click", function() {
 
-        // Get the panel immediately after accord-btn
         const panel = item.nextElementSibling;
-
-        // Check whether the selected panel is already open
         const isExpanded = this.getAttribute("aria-expanded") === "true";
 
-        // Close all panels and reset their buttons
-        acc.forEach((otherItem) => {
-
-            const otherButton = otherItem.querySelector(".p-faq_btn");
-
-            otherButton.classList.remove("active");
-
-            otherButton.setAttribute("aria-expanded", "false");
-
-            otherItem.nextElementSibling.classList.remove("is-open");
-
-        });
-
-        // Open the selected panel if it was previously closed
-        if (!isExpanded) {
-
-            this.classList.add("active");
-
-            this.setAttribute("aria-expanded", "true");
-
-            panel.classList.add("is-open");
-
-        }
+        this.classList.toggle("active", !isExpanded);
+        this.setAttribute("aria-expanded", String(!isExpanded));
+        panel.classList.toggle("is-open", !isExpanded);
 
     });
 
