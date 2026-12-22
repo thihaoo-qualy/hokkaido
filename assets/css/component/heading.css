@@ -1,1 +1,18 @@
 /* Optional shared heading styles go here. */
+.p-ttl-h {
+  font-size: 32px;
+  color: #03561e;
+  text-align: center;
+}
+
+.p-ttl-h {
+  font-size: 24px;
+  margin-bottom: 32px;
+}
+
+.p-ttl-sub {
+  display: block;
+  color: #90c31e;
+  text-align: center;
+  font-size: 20px;
+}

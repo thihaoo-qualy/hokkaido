@@ -13,6 +13,7 @@
 @import url("./layout/footer.css");
 
 /* Shared components */
+@import url("./component/heading.css");
 @import url("./component/button.css");
 @import url("./component/accordion.css");
 

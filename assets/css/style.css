@@ -751,19 +751,6 @@ body {
   text-align: center;
 }
 
-.p-ttl-h {
-  font-size: 32px;
-  color: #03561e;
-  text-align: center;
-}
-
-.p-ttl-sub {
-  display: block;
-  color: #90c31e;
-  text-align: center;
-  font-size: 20px;
-}
-
 .p-convo_txt {
   font-size: 22px;
 }
@@ -856,10 +843,7 @@ body {
     padding: 0 15px;
   }
 
-  .p-ttl-h {
-    font-size: 24px;
-    margin-bottom: 32px;
-  }
+ 
 
   .p-about-ttl {
     font-size: 14px;
