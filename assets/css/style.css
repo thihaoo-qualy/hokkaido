@@ -100,6 +100,7 @@ body {
 .p-mv {
   display: flex;
   justify-content: center;
+  gap: 30px;
   /* margin: 0 auto; */
   margin: 23px auto 0px auto;
 }
@@ -107,9 +108,8 @@ body {
 .p-mv_left {
   background-image: url("../images/left-background-map.png");
   background-repeat: no-repeat;
-  background-position: center top;
-  /* background-size: 9% auto; */
-  background-size: contain;
+  background-position: calc(50% + 50px) top;
+  background-size: 470px auto;
   position: relative;
 
   padding-left: 20px;
@@ -118,7 +118,7 @@ body {
   flex-direction: column;
   align-items: flex-start;
 
-  padding-top: 140px;
+  padding-top: 110px;
   margin-bottom: 46px;
 }
 
@@ -130,6 +130,7 @@ body {
 .p-mv_ttl {
   font-size: 60px;
   font-weight: bold;
+  margin:0 auto;
 }
 
 .p-mv_ttl span {
@@ -149,8 +150,8 @@ body {
 
 .p-mv_visual {
   display: block;
-  width: 100%;
   max-width: 693px;
+  width: 100%;
 }
 
 .p-mv_visual img {
