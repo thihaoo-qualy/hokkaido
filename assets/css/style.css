@@ -14,18 +14,19 @@ body {
 }
 
 .p-nav {
-  padding: 40px 80px 0px 80px;
+   margin: 0 auto;
+  padding: 40px 30px 0;
+  max-width: 1820px;
+  width: 100%;
 }
 
 .p-nav_inner {
-  position: sticky;
   top: 20px;
-
-  max-width: 1800px;
-  width: 100%;
+  /* max-width: 1820px;
+  width: 100%; */
   padding: 10px 30px;
   background-color: #ffffff;
-  margin: 0 auto;
+ 
   border-radius: 15px;
 
   display: flex;
@@ -130,7 +131,7 @@ body {
 .p-mv_ttl {
   font-size: 60px;
   font-weight: bold;
-  margin:0 auto;
+  margin: 0 auto;
 }
 
 .p-mv_ttl span {
@@ -145,7 +146,6 @@ body {
 
 .p-mv_btn {
   background-color: #90c31e;
-  margin-left: 141px;
 }
 
 .p-mv_visual {
@@ -648,7 +648,7 @@ body {
   }
 
   .p-mv_left {
-    padding-top: 140px; 
+    padding-top: 140px;
     margin-bottom: 40px;
   }
 
@@ -804,9 +804,14 @@ body {
 .p-about_btn {
   background-color: #90c31e;
   color: #ffffff;
+  font-size: 20px;
   margin-top: 76px;
   margin-bottom: 34px;
   position: relative;
+
+  max-width: 400px;
+  width: 100%;
+  border-radius: 30px;
 
   margin-left: auto;
   margin-right: auto;
