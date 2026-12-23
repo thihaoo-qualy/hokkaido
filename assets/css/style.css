@@ -275,7 +275,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 5px 5px;
+  padding: 5px 15px;
 }
 
 .p-sp-nav_toggle {
@@ -322,6 +322,8 @@ body {
   font-size: 10px;
   color: #ffffff;
   text-align: center;
+
+  margin-top:4px;
 }
 
 .p-close-text {
@@ -1003,6 +1005,13 @@ body {
   #top--btn {
     width: 40px;
     height: 40px;
+    right: 33.5px;
+  }
+
+  .question-section .c-button {
+    width: calc(100% - 18.5px);
+    margin-right: 18.5px;
+    margin-left: auto;
   }
 
   .question-section {
