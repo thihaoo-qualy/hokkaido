@@ -22,13 +22,9 @@ body {
 
 .p-nav_inner {
   top: 20px;
-  /* max-width: 1820px;
-  width: 100%; */
   padding: 10px 30px;
   background-color: #ffffff;
-
   border-radius: 15px;
-
   display: flex;
   gap: 20px;
   justify-content: space-between;
@@ -102,7 +98,7 @@ body {
   display: flex;
   justify-content: center;
   gap: 30px;
-  /* margin: 0 auto; */
+
   margin: 23px auto 0px auto;
 }
 
@@ -246,6 +242,7 @@ body {
 }
 
 .p-news_btn {
+  font-size: 14px;
   align-self: center;
   position: relative;
 }
@@ -265,7 +262,6 @@ body {
 
 .p-sp-nav {
   display: none;
-  /* position: relative; */
 }
 
 .p-sp-nav_inner {
@@ -620,7 +616,6 @@ body {
     width: 100%;
     height: 100vh;
     margin: 0;
-    /* padding: 80px 24px 24px; */
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -639,146 +634,6 @@ body {
   }
   .p-news_item span {
     padding: 5px 12px;
-  }
-}
-
-@media screen and (max-width: 768px) {
-  .home-section {
-    background: linear-gradient(to bottom, #eff8e3 80%, transparent 80%);
-  }
-
-  .p-mv_left {
-    padding-top: 140px;
-    margin-bottom: 40px;
-  }
-
-  .p-news_item {
-    flex-wrap: wrap;
-    justify-content: flex-start;
-    column-gap: 30px;
-  }
-
-  .p-news_item span + p {
-    flex-basis: 100%;
-  }
-
-  .p-news_list::after {
-    text-align: center;
-    width: 100%;
-    top: 85%;
-    left: auto;
-    right: auto;
-    border-right: none;
-    border-bottom: 1.5px dashed #bebebe;
-  }
-
-  .p-news_head {
-    text-align: center;
-  }
-
-  .p-news_head p:first-child {
-    font-size: 24px;
-  }
-
-  .p-news_head p:nth-child(2) {
-    font-size: 14px;
-  }
-
-  .p-news_item p:first-child {
-    font-size: 14px;
-  }
-  .p-news_item span {
-    font-size: 12px;
-  }
-
-  .p-news_item span + p {
-    text-align: left;
-    font-size: 14px;
-  }
-
-  .p-news_btn {
-    margin-top: 40px;
-    align-self: flex-end;
-    padding-right: 50px;
-  }
-
-  .p-news_btn::after {
-    right: 0;
-  }
-
-  .p-news_list::after {
-    top: 83%;
-  }
-}
-
-@media screen and (max-width: 768px) {
-  .p-mv {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    margin-top: 40px;
-    padding: 0 20px;
-  }
-
-  .p-mv_ttl {
-    font-size: 30px;
-    /* text-align: center; */
-    align-self: center;
-  }
-
-  .p-mv_btn {
-    margin: 0 auto;
-  }
-
-  .p-mv_left {
-    background-image: url("../images/sp-left-bg.png");
-    background-position: left center;
-    padding-left: 0px;
-  }
-
-  .left-img-p {
-    margin-top: 41px;
-    margin-bottom: 65px;
-  }
-
-  .p-mv_btn {
-    font-size: 20px;
-  }
-
-  .p-mv {
-    position: relative;
-    isolation: isolate;
-  }
-
-  .p-mv::before {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    top: 0;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    background: url("../images/left-background-map.png") left top / auto
-      no-repeat;
-  }
-
-  .p-mv_left {
-    background: none;
-  }
-
-  .p-mv-txt {
-    font-size: 16px;
-  }
-
-  .p-mv_sp {
-    margin-top: 30px;
-  }
-}
-
-@media screen and (max-width: 500px) {
-  .p-mv {
-    margin-top: 60px;
   }
 }
 
@@ -854,56 +709,6 @@ body {
   }
 }
 
-@media screen and (max-width: 768px) {
-  .p-convo_txt {
-    font-size: 16px;
-    margin-bottom: 78px;
-  }
-
-  .triangle-people img {
-    margin: 0 auto;
-  }
-
-  .pc-br {
-    display: none;
-  }
-
-  .triangle-people {
-    margin: 0 auto;
-  }
-
-  .p-about_btn {
-    font-size: 14px;
-    margin-top: 79px;
-    margin-bottom: 39px;
-    max-width: 345px;
-  }
-
-  .l-common-container {
-    padding: 0 15px;
-  }
-
-  .p-about-ttl {
-    font-size: 14px;
-  }
-
-  .p-about_txt {
-    font-size: 14px;
-    word-spacing: normal;
-    line-height: 1.5;
-  }
-
-  .first-p-br {
-    display: none;
-  }
-}
-
-@media screen and (max-width: 768px) {
-  .about-us-section {
-    padding: 60px 0;
-  }
-}
-
 /* About Myanmar Section */
 .about-myanmar-section {
   background-image: url("../images/bg-mm.png");
@@ -938,58 +743,11 @@ body {
   text-align: center;
 }
 
-@media screen and (max-width: 768px) {
-  .about-myanmar-section {
-    padding: 62px 0;
-    margin-bottom: 57px;
-  }
-
-  .about-mm {
-    margin: 0 auto;
-    width: 100%;
-  }
-
-  .p-header {
-    font-size: 16px;
-    margin-bottom: 50px;
-  }
-
-  .mm-p {
-    text-align: left;
-    font-size: 14px;
-  }
-
-  .mm-button {
-    margin-top: 49px;
-  }
-}
-
 /* question section */
 
 .question-section {
   background-color: #ffffff;
-
   padding-bottom: 200px;
-  /* padding-bottom: 160px; */
-}
-
-@media screen and (max-width: 768px) {
-  .sp-br {
-    display: block;
-  }
-  .pc-icon {
-    display: none;
-  }
-
-  .sp-icon {
-    display: block;
-  }
-
-  .up-arrow {
-    width: 40px;
-    height: 40px;
-    margin-top: 40px;
-  }
 }
 
 /* footer section */
@@ -1032,6 +790,216 @@ body {
 }
 
 @media screen and (max-width: 768px) {
+  .home-section {
+    background: linear-gradient(to bottom, #eff8e3 80%, transparent 80%);
+  }
+
+  .p-mv_left {
+    padding-top: 140px;
+    margin-bottom: 40px;
+  }
+
+  .p-news_item {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    column-gap: 30px;
+  }
+
+  .p-news_item span + p {
+    flex-basis: 100%;
+  }
+
+  .p-news_list::after {
+    text-align: center;
+    width: 100%;
+    top: 85%;
+    left: auto;
+    right: auto;
+    border-right: none;
+    border-bottom: 1.5px dashed #bebebe;
+  }
+
+  .p-news_head {
+    text-align: center;
+  }
+
+  .p-news_head p:first-child {
+    font-size: 24px;
+  }
+
+  .p-news_head p:nth-child(2) {
+    font-size: 14px;
+  }
+
+  .p-news_item p:first-child {
+    font-size: 14px;
+  }
+  .p-news_item span {
+    font-size: 12px;
+  }
+
+  .p-news_item span + p {
+    text-align: left;
+    font-size: 14px;
+  }
+
+  .p-news_btn {
+    margin-top: 40px;
+    align-self: flex-end;
+    padding-right: 50px;
+  }
+
+  .p-news_btn::after {
+    right: 0;
+  }
+
+  .p-news_list::after {
+    top: 83%;
+  }
+
+  .p-mv {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    padding: 0 20px;
+    position: relative;
+    isolation: isolate;
+    gap: 0px;
+  }
+
+  .p-mv_ttl {
+    font-size: 30px;
+    /* text-align: center; */
+    align-self: center;
+  }
+
+  .p-mv_btn {
+    margin: 0 auto;
+    font-size: 20px;
+  }
+
+  .p-mv_left {
+    background-image: url("../images/sp-left-bg.png");
+    background-position: left center;
+    padding-left: 0px;
+  }
+
+  .left-img-p {
+    margin-top: 41px;
+    margin-bottom: 65px;
+  }
+
+  .p-mv::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: url("../images/left-background-map.png") left top / auto
+      no-repeat;
+  }
+
+  .p-mv_left {
+    background: none;
+  }
+
+  .p-mv-txt {
+    font-size: 16px;
+  }
+
+  .p-mv_sp {
+    margin-top: 30px;
+  }
+  .p-convo_txt {
+    font-size: 16px;
+    margin-bottom: 78px;
+  }
+
+  .triangle-people img {
+    margin: 0 auto;
+  }
+
+  .pc-br {
+    display: none;
+  }
+
+  .triangle-people {
+    margin: 0 auto;
+  }
+
+  .p-about_btn {
+    font-size: 14px;
+    margin-top: 79px;
+    margin-bottom: 39px;
+    max-width: 345px;
+  }
+
+  .l-common-container {
+    padding: 0 15px;
+  }
+
+  .p-about-ttl {
+    font-size: 14px;
+  }
+
+  .p-about_txt {
+    font-size: 14px;
+    word-spacing: normal;
+    line-height: 1.5;
+  }
+
+  .first-p-br {
+    display: none;
+  }
+  .about-us-section {
+    padding: 60px 0;
+  }
+
+  .about-myanmar-section {
+    padding: 62px 0;
+    margin-bottom: 57px;
+  }
+
+  .about-mm {
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .p-header {
+    font-size: 16px;
+    margin-bottom: 50px;
+  }
+
+  .mm-p {
+    text-align: left;
+    font-size: 14px;
+  }
+
+  .mm-button {
+    margin-top: 49px;
+  }
+
+  .sp-br {
+    display: block;
+  }
+  .pc-icon {
+    display: none;
+  }
+
+  .sp-icon {
+    display: block;
+  }
+
+  .up-arrow {
+    width: 40px;
+    height: 40px;
+    margin-top: 40px;
+  }
+
   #top--btn {
     width: 40px;
     height: 40px;
@@ -1045,5 +1013,15 @@ body {
     font-size: 14px;
     max-height: 60px;
     padding: 20px 10px;
+  }
+
+  .p-about_btn {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .p-mv {
+    margin-top: 60px;
   }
 }
