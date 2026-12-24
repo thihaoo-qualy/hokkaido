@@ -18,32 +18,6 @@ acc.forEach((item) => {
 });
 
 
-// hamburger menu
-const menuCheckbox = document.getElementById("menuCheckbox");
-
-document.querySelectorAll(".p-sp-nav_list a").forEach((link) => {
-    link.addEventListener("click", () => {
-        menuCheckbox.checked = false;
-    });
-});
-
-// no scroll
-const navLinks = document.querySelectorAll('.p-sp-nav_list a');
-
-// 1. Lock or unlock scroll when the hamburger checkbox is toggled
-menuCheckbox.addEventListener('change', () => {
-  document.body.classList.toggle('u-no-scroll', menuCheckbox.checked);
-});
-
-// 2. Uncheck the box and unlock scroll when any menu link is clicked
-navLinks.forEach(link => {
-  link.addEventListener('click', () => {
-    menuCheckbox.checked = false;
-    document.body.classList.remove('u-no-scroll');
-  });
-});
-
-
 // scroll to top
 const topButton = document.getElementById("top--btn");
 const footer = document.querySelector(".hokkaido-footer");
@@ -67,6 +41,21 @@ topButton.addEventListener("click", function (event) {
         behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
             ? "auto"
             : "smooth"
+    });
+});
+
+// header section
+const menuCheckbox = document.getElementById('menuCheckbox');
+const menuLinks = document.querySelectorAll('.p-pc-nav a[href^="#"]');
+
+menuCheckbox.addEventListener('change', function () {
+    document.body.classList.toggle('u-no-scroll', this.checked);
+});
+
+menuLinks.forEach((link) => {
+    link.addEventListener('click', () => {
+        menuCheckbox.checked = false;
+        document.body.classList.remove('u-no-scroll');
     });
 });
 
