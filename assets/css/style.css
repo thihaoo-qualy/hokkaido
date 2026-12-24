@@ -122,13 +122,9 @@ body {
   display: none;
 }
 
-.pc-news-ttl {
-  display: block;
-}
 
-.sp-news-ttl {
-  display: none;
-}
+
+
 
 @media screen and (max-width: 1707px) {
   .p-nav_contents > li:first-child + li {
@@ -646,7 +642,8 @@ body {
   .p-news_list::after {
     text-align: center;
     width: 100%;
-    top: 56%;
+    top: 70%;
+    
     left: auto;
     right: auto;
     border-right: none;
@@ -1029,14 +1026,6 @@ body {
     top: 83%;
   }
 
-  .pc-news-ttl {
-    display: none;
-  }
-
-  .sp-news-ttl {
-    display: block;
-    font-size: 14px;
-  }
 
   .p-mv {
     display: flex;
