@@ -260,6 +260,7 @@ body {
     top: 23%;
     left: 9px;
   }
+
 }
 
 .p-sp-nav {
@@ -345,27 +346,31 @@ body {
     left: 0;
     z-index: 0;
     box-sizing: border-box;
-    height: calc(100vh - 80px);
-    height: calc(100dvh - 80px);
+    height: 0;
     margin: 0;
     display: block;
-    overflow-y: auto;
+    overflow: hidden;
     overscroll-behavior: contain;
     background-color: #ffffff;
-    transform: translateY(-100%);
+    opacity: 0;
     visibility: hidden;
     pointer-events: none;
     transition:
-      transform 0.4s ease,
+      height 0.4s ease,
+      opacity 0.3s ease,
       visibility 0s linear 0.4s;
   }
 
   body.u-no-scroll .p-nav > .p-pc-nav {
-    transform: translateY(0);
+    height: calc(100vh - 80px);
+    height: calc(100dvh - 80px);
+    overflow-y: auto;
+    opacity: 1;
     visibility: visible;
     pointer-events: auto;
     transition:
-      transform 0.4s ease,
+      height 0.4s ease,
+      opacity 0.3s ease,
       visibility 0s;
   }
 
