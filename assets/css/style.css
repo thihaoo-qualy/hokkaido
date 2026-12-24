@@ -286,7 +286,7 @@ body {
   }
 
   body.u-no-scroll {
-    background-color: #ffffff;
+    background-color: transparent;
   }
 
   /* hide top,oshirase,mail */
@@ -308,7 +308,7 @@ body {
     max-width: none;
     margin: 0;
     padding: 0;
-    background-color: #ffffff;
+    background-color: transparent;
     border-radius: 0;
     padding: 0 15px;
   }
@@ -318,9 +318,18 @@ body {
     inset: 0;
     z-index: 1;
     border-radius: inherit;
-    background-color: #ffffff;
+    background-color: transparent;
     content: "";
     pointer-events: none;
+  }
+
+  body.u-no-scroll .p-nav,
+  body.u-no-scroll .p-nav::before {
+    background-color: #ffffff;
+  }
+
+  body.u-no-scroll .p-nav::before {
+    top: -20px;
   }
 
   .p-logo,
@@ -365,8 +374,9 @@ body {
     min-height: 100%;
     flex-direction: column;
     align-items: center;
-    justify-content: safe center;
+    justify-content: flex-start;
     gap: min(57px, 6vh);
+    padding-top: 132px;
   }
 
   .p-nav_contents > li {
@@ -497,7 +507,8 @@ body {
 /* home section */
 .bg-color {
   padding-top: 40px;
-  background-color: #ffffff;
+  background: linear-gradient(to bottom,  #EFF8E3 85%, transparent 85%);
+
 }
 
 @media screen and (max-width: 931px) {
@@ -937,6 +948,10 @@ body {
 }
 
 @media screen and (max-width: 768px) {
+  .home-section {
+    background: linear-gradient(to bottom, #eff8e3 80%, transparent 80%);
+  }
+
   .p-mv_left {
     padding-top: 140px;
     margin-bottom: 40px;
