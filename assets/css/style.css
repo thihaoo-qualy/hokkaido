@@ -606,10 +606,6 @@ body {
     margin-right: 14px;
   }
 
-  /* .p-news_list {
-    padding: 0 15px;
-  } */
-
   .p-news_list::after {
     right: -20px;
   }
@@ -921,7 +917,7 @@ body {
   }
 
   .p-news {
-    margin-bottom: 0px;
+    margin-bottom: 20px;
   }
 
   .p-news_item {
@@ -1083,8 +1079,9 @@ body {
   .first-p-br {
     display: none;
   }
+  
   .about-us-section {
-    padding: 60px 0;
+    padding: 37px 0;
   }
 
   .about-myanmar-section {
