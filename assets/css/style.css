@@ -746,6 +746,7 @@ body {
     background-color: transparent;
     border-radius: 0;
     padding: 0 15px;
+    background: #ffffff;
   }
 
   .p-nav::before {
