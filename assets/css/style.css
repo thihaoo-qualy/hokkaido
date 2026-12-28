@@ -629,7 +629,7 @@ body {
   }
 
   .p-news_list::after {
-    top: 70%;
+    top: 57%;
     right: -5px;
   }
 }
@@ -893,6 +893,20 @@ body {
   }
   .p-news_item span {
     padding: 5px 12px;
+  }
+}
+
+@media screen and (max-width: 802px) {
+  .p-news_item {
+    gap: 2px;
+  }
+
+  .p-news_item span {
+    padding: 5px 7px;
+  }
+
+  .p-news_list::after {
+    top: 61%;
   }
 }
 
