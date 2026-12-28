@@ -182,8 +182,8 @@ body {
   }
 
   .p-nav_link a.p-mail_icon {
-  padding: 13px 7px 13px 40px;
-}
+    padding: 13px 7px 13px 40px;
+  }
 
   .p-mail_icon::before {
     left: 6px;
@@ -585,7 +585,7 @@ body {
   .p-news_list::after {
     text-align: center;
     width: 100%;
-    top: 70%;
+    top: 57%;
 
     left: auto;
     right: auto;
@@ -629,6 +629,7 @@ body {
   }
 
   .p-news_list::after {
+    top: 70%;
     right: -5px;
   }
 }
