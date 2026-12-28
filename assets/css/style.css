@@ -107,7 +107,7 @@ body {
   position: absolute;
   content: "";
 
-  background-image: url("/assets/images/envlope.png");
+  background-image: url("../images/envlope.png");
   background-size: contain;
   background-repeat: no-repeat;
 
