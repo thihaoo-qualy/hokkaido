@@ -606,9 +606,9 @@ body {
     margin-right: 14px;
   }
 
-  .p-news_list {
+  /* .p-news_list {
     padding: 0 15px;
-  }
+  } */
 
   .p-news_list::after {
     right: -20px;
@@ -939,7 +939,8 @@ body {
     width: 100%;
     top: 85%;
     left: auto;
-    right: auto;
+    /* right: auto; */
+    right: 0;
     border-right: none;
     border-bottom: 1.5px dashed #bebebe;
   }
