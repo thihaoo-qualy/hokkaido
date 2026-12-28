@@ -756,8 +756,8 @@ body {
     flex-direction: column;
     align-items: center;
     justify-content: flex-start;
-    gap: min(57px, 6vh);
-    padding-top: 132px;
+    gap: min(21px, 6vh);
+    padding-top: 110px;
   }
 
   .p-nav_contents > li {
